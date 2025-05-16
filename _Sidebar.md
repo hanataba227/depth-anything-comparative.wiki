@@ -1,4 +1,4 @@
-# 정기 회의 7회차
+# 모빌리티 캡스톤디자인1 경량하조
 <ul>
   <li><a href="https://github.com/hanataba227/depth-anything-comparative/wiki"> :ticket:
  메인 페이지</a></li>
