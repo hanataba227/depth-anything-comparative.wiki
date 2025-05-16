@@ -1,4 +1,4 @@
-# FabLab 예약 시스템
+# 정기 회의 7회차
 <ul>
   <li><a href="https://github.com/Vactor0911/fablab-booking-system/wiki"> :ticket:
  메인 페이지</a></li>
