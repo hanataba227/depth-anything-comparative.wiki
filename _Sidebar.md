@@ -5,7 +5,7 @@
 </ul>
 
 <hr />
-🗒️ 회의록
+🗒️ 정기 회의록
 <ul>
     <li><a href="https://github.com/hanataba227/depth-anything-comparative/wiki/2025.03.17-%EC%A0%95%EA%B8%B0-%ED%9A%8C%EC%9D%98-1%ED%9A%8C%EC%B0%A8">2025.03.17 정기 회의 1회차</a></li>
     <li><a href="https://github.com/hanataba227/depth-anything-comparative/wiki/2025.03.26-%EC%A0%95%EA%B8%B0-%ED%9A%8C%EC%9D%98-2%ED%9A%8C%EC%B0%A8">2025.03.26 정기 회의 2회차</a></li>
@@ -17,7 +17,7 @@
   </ul>
 
 <hr />
-🗒️ 회의록
+🗒️ 조별 보고
 <ul>
     <li><a href="https://github.com/hanataba227/depth-anything-comparative/wiki/2025.04.10-%EC%A1%B0%EB%B3%84-%EB%B3%B4%EA%B3%A0-1%ED%9A%8C%EC%B0%A8">2025.04.10 조별 보고 1회차</a></li>
     <li><a href="https://github.com/hanataba227/depth-anything-comparative/wiki/2025.04.17-%EC%A1%B0%EB%B3%84-%EB%B3%B4%EA%B3%A0-2%ED%9A%8C%EC%B0%A8">2025.04.17 조별 보고 2회차</a></li>
