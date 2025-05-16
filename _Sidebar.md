@@ -28,5 +28,5 @@
 🗒️ 개인 페이지
 <ul>
     <li><a href="https://github.com/hanataba227/depth-anything-comparative/wiki/2025.05.15-%EC%9E%84%ED%9D%AC%EC%A7%84-%EC%A7%84%ED%96%89-%EB%82%B4%EC%9A%A9-%EC%A0%95%EB%A6%AC">2025.05.15 임희진 진행 내용 정리</a></li>
-    <li><a href="https://github.com/hanataba227/depth-anything-comparative/wiki/2025.04.17-%EC%A1%B0%EB%B3%84-%EB%B3%B4%EA%B3%A0-2%ED%9A%8C%EC%B0%A8">2025.04.17 조별 보고 2회차</a></li>
+    <li><a href="https://github.com/hanataba227/depth-anything-comparative/wiki/2025.05.16-%EC%9E%84%ED%9D%AC%EC%A7%84-%EC%A7%84%ED%96%89-%EB%82%B4%EC%9A%A9-%EC%A0%95%EB%A6%AC">2025.05.16 임희진 진행 내용 정리</a></li>
   </ul>
