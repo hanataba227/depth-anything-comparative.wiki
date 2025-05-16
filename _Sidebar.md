@@ -11,7 +11,7 @@
     <li><a href="https://github.com/hanataba227/depth-anything-comparative/wiki/2025.03.26-%EC%A0%95%EA%B8%B0-%ED%9A%8C%EC%9D%98-2%ED%9A%8C%EC%B0%A8">2025.03.26 정기 회의 2회차</a></li>
     <li><a href="https://github.com/hanataba227/depth-anything-comparative/wiki/2025.03.31-%EC%A0%95%EA%B8%B0-%ED%9A%8C%EC%9D%98-3%ED%9A%8C%EC%B0%A8">2025.03.31 정기 회의 3회차</a></li>
     <li><a href="https://github.com/hanataba227/depth-anything-comparative/wiki/2025.04.07-%EC%A0%95%EA%B8%B0-%ED%9A%8C%EC%9D%98-4%ED%9A%8C%EC%B0%A8">2025.04.07 정기 회의 4회차</a></li>
-    <li><a href="https://github.com/hanataba227/depth-anything-comparative/wiki/2025.04.29-%EC%A0%95%EA%B8%B0%ED%9A%8C%EC%9D%98-5%ED%9A%8C%EC%B0%A8">2025.04.29 정기회의 5회차</a></li>
-    <li><a href="https://github.com/hanataba227/depth-anything-comparative/wiki/2025.04.29-%EC%A0%95%EA%B8%B0%ED%9A%8C%EC%9D%98-5%ED%9A%8C%EC%B0%A8">2025.05.05 정기회의 6회차</a></li>
-    <li><a href="https://github.com/hanataba227/depth-anything-comparative/wiki/2025.05.11-%EC%A0%95%EA%B8%B0%ED%9A%8C%EC%9D%98-7%ED%9A%8C%EC%B0%A8">2025.05.11 정기회의 7회차</a></li>
+    <li><a href="https://github.com/hanataba227/depth-anything-comparative/wiki/2025.04.29-%EC%A0%95%EA%B8%B0%ED%9A%8C%EC%9D%98-5%ED%9A%8C%EC%B0%A8">2025.04.29 정기 회의 5회차</a></li>
+    <li><a href="https://github.com/hanataba227/depth-anything-comparative/wiki/2025.04.29-%EC%A0%95%EA%B8%B0%ED%9A%8C%EC%9D%98-5%ED%9A%8C%EC%B0%A8">2025.05.05 정기 회의 6회차</a></li>
+    <li><a href="https://github.com/hanataba227/depth-anything-comparative/wiki/2025.05.11-%EC%A0%95%EA%B8%B0%ED%9A%8C%EC%9D%98-7%ED%9A%8C%EC%B0%A8">2025.05.11 정기 회의 7회차</a></li>
   </ul>
