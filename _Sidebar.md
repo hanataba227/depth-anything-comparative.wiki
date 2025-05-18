@@ -26,7 +26,13 @@
 
 <hr />
 🗒️ 개인 페이지
-<ul>
+<ul> 한승우
+    <li><a href="">내용 정리</a></li>
+  </ul>
+<ul> 임희진
     <li><a href="https://github.com/hanataba227/depth-anything-comparative/wiki/2025.05.15-%EC%9E%84%ED%9D%AC%EC%A7%84-%EC%A7%84%ED%96%89-%EB%82%B4%EC%9A%A9-%EC%A0%95%EB%A6%AC">2025.05.15 임희진 진행 내용 정리</a></li>
     <li><a href="https://github.com/hanataba227/depth-anything-comparative/wiki/2025.05.16-%EC%9E%84%ED%9D%AC%EC%A7%84-%EC%A7%84%ED%96%89-%EB%82%B4%EC%9A%A9-%EC%A0%95%EB%A6%AC">2025.05.16 임희진 진행 내용 정리</a></li>
+  </ul>
+<ul> 강영희
+    <li><a href="">내용 정리</a></li>
   </ul>
